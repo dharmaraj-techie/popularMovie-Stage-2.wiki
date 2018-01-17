@@ -1,0 +1,2 @@
+To make this app work you need an api key from the [The Movie DB](https://www.themoviedb.org/) website 
+[here](popularMovie-Stage-2/app/src/main/java/com/example/dharmaraj/popularmovie/utilities/NetworkUtilities.java)
